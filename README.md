@@ -12,7 +12,7 @@ Plataforma completa de e-commerce especializada en la venta de café colombiano.
 |------------|------------|-------------|
 | **Frontend** | [historias-cafe-client](https://github.com/andresdiazf/historias-cafe-client) | Interface de usuario con HTML/CSS/JS |
 | **Backend** | [historias-cafe-api](https://github.com/andresdiazf/historias-cafe-api) | API REST con Spring Boot |
-| **En Producción** | https://historias-cafe-client.onrender.com/pages/home/home.html  | Despliege en Render.com - Nota: Al ser una cuenta Free por favor esperar el cargue de la APP |
+| **Demo: En Producción, despliege Free Tier en Render, por favor espera 60 Segundos para ejecución del Servidor ** | https://historias-cafe-client.onrender.com/pages/home/home.html  | Despliege en Render.com - Nota: Al ser una cuenta Free por favor esperar el cargue de la APP |
 
 ---
 
